@@ -1,1 +1,1 @@
-# hackathon-team
+# Study Hub
